@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--color-bg);
+  --color-foreground: var(--color-fg);
+  --color-primary: var(--color-pri);
+  --color-primary-foreground: var(--color-on-pri);
+  --color-secondary: var(--color-sec);
+  --color-secondary-foreground: var(--color-on-sec);
+  --color-accent: var(--color-acc);
+  --color-accent-foreground: var(--color-on-acc);
+  --color-card: var(--color-crd);
+  --color-card-foreground: var(--color-on-crd);
+  --color-muted: var(--color-mut);
+  --color-muted-foreground: var(--color-on-mut);
+  --color-border: var(--color-brd);
+  --color-destructive: var(--color-dst);
+  --color-destructive-foreground: var(--color-on-dst);
+  --color-warning: var(--color-wrn);
+  --color-warning-foreground: var(--color-on-wrn);
+  --color-ring: var(--color-rng);
+
+  --font-sans: var(--font-fira-sans), "Fira Sans", system-ui, sans-serif;
+  --font-mono: var(--font-fira-code), "Fira Code", ui-monospace, monospace;
+}
+
+/* Design tokens dari web/design-system/scalping-ai-terminal/tokens.css (UI/UX Pro Max) */
+:root,
+.dark {
+  --color-bg: #020617;
+  --color-fg: #f8fafc;
+  --color-pri: #0f172a;
+  --color-on-pri: #ffffff;
+  --color-sec: #1e293b;
+  --color-on-sec: #ffffff;
+  --color-acc: #22c55e;
+  --color-on-acc: #0f172a;
+  --color-crd: #0e1223;
+  --color-on-crd: #f8fafc;
+  --color-mut: #1a1e2f;
+  --color-on-mut: #94a3b8;
+  --color-brd: #334155;
+  --color-dst: #ef4444;
+  --color-on-dst: #ffffff;
+  --color-wrn: #f59e0b;
+  --color-on-wrn: #0f172a;
+  --color-rng: #22c55e;
+
+  --space-xs: 2px;
+  --space-sm: 4px;
+  --space-md: 8px;
+  --space-lg: 12px;
+  --space-xl: 16px;
+  --space-2xl: 24px;
+  --space-3xl: 32px;
+}
+
+* {
+  border-color: var(--color-brd);
+}
+
+html {
+  background-color: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-fg);
+  overflow-x: clip;
+}
+
+button,
+a {
+  touch-action: manipulation;
+  user-select: none;
+}
+
+/* Cegah iOS Safari auto-zoom pada input tanpa memblokir aksesibilitas zoom */
+@media (pointer: coarse) {
+  input,
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

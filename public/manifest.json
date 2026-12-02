@@ -1,0 +1,20 @@
+{
+  "name": "Scalping AI Terminal",
+  "short_name": "Scalping AI",
+  "description": "Terminal analitik saham IDX realtime dengan engine scalping, BSJP, ARA Hunter, dan Akumulasi Bandar.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

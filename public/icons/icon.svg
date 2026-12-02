@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#020617"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="#0F172A" stroke="#1E293B" stroke-width="8"/>
+  <!-- Left bearish candle -->
+  <line x1="156" y1="168" x2="156" y2="372" stroke="#EF4444" stroke-width="16" stroke-linecap="round"/>
+  <rect x="128" y="216" width="56" height="108" rx="12" fill="#EF4444"/>
+  <!-- Middle bullish candle -->
+  <line x1="256" y1="128" x2="256" y2="352" stroke="#22C55E" stroke-width="16" stroke-linecap="round"/>
+  <rect x="228" y="176" width="56" height="132" rx="12" fill="#22C55E"/>
+  <!-- Right breakout candle -->
+  <line x1="356" y1="96" x2="356" y2="308" stroke="#4ADE80" stroke-width="16" stroke-linecap="round"/>
+  <rect x="328" y="132" width="56" height="136" rx="12" fill="#4ADE80"/>
+  <!-- Trend accent -->
+  <path d="M112 396 L216 336 L296 356 L400 264" stroke="#38BDF8" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
